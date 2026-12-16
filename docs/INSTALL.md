@@ -282,3 +282,4 @@ claude mcp add hanrei -- npx -y github:hellboy84/hanreikensaku-mcp
 | 方法B（npx）で起動しない | Windowsでは `cmd` を使う書き方を試す（「[方法B](#方法bクローンせずに使うnpx)」の説明）。インターネットにつながっているか。だめなら方法Aを使う |
 | `node` が見つからないと言われる | `command` を `node` のフルパスにする |
 | `dist/local.js` がない | `hanreikensaku-mcp` のフォルダで `npm install` を実行する |
+| 起動はするが、検索で「裁判所サイトに接続できませんでした（fetch failed）」になる | 会社や大学、クラウドのVMなど、プロキシ経由でしかインターネットにつながらない環境の可能性があります。Node.js の fetch は環境変数 `HTTPS_PROXY` を読まないため、Node.js 22.21 以上で、起動時の環境変数に `NODE_USE_ENV_PROXY=1` を加える（設定ファイルなら `"env": { "NODE_USE_ENV_PROXY": "1" }`） |
