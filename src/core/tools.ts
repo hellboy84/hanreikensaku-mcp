@@ -9,7 +9,7 @@ import { CATEGORIES, CATEGORY_KEYS, DETAIL_TYPES, PAGE_SIZE } from './site.js';
 import { renderText, type JudgmentText } from './text.js';
 
 export const SERVER_NAME = 'hanreikensaku-mcp';
-export const SERVER_VERSION = '0.1.0';
+export const SERVER_VERSION = '0.1.1';
 
 export const DEFAULT_MAX_CHARS = 12_000;
 export const MAX_MAX_CHARS = 40_000;
